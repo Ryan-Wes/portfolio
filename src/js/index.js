@@ -33,8 +33,22 @@ Costumo dizer que o que ainda não sei, me esforço ao máximo para aprender o m
     experienceTitle: 'Experiência <strong>Profissional</strong>',
     experiences: [
       {
-        date: "abr 2025 - o momento",
-        title: "Analista Técnico",
+        date: "ago 2026 - o momento",
+        title: "Analista Técnico de Planejamento · Automação de Processos",
+        company: "Elecnor",
+        location: "Barra, Bahia · Presencial",
+        bullets: [
+          "Desenvolvimento de ferramenta interna baseada em RAG (E-CIP) para consulta rápida de códigos técnicos (CIP) com resposta em linguagem natural, agilizando o acesso da equipe à informação técnica de custo.",
+          "Criação de painel web (Painel RMO) para reserva de números de requisição de mão de obra em tempo real, substituindo o controle em folha impressa e sincronizando as reservas entre toda a equipe.",
+          "Automação de rotinas de planejamento e tratamento de dados com apoio de IA, reduzindo trabalho manual e tempo de execução.",
+          "Integração e consolidação de dados entre sistemas internos (SISAP, SISGAO) e planilhas, garantindo padronização e rastreabilidade das informações.",
+          "Modelagem de dados de custo para análise físico-financeira, com detecção de desvios entre previsto e realizado.",
+          "Automação da geração de relatórios técnicos e dashboards analíticos recorrentes, reduzindo esforço manual e padronizando o output.",
+        ],
+      },
+      {
+        date: "fev 2025 - dez 2025",
+        title: "Analista Técnico de Engenharia · Automação de Processos",
         company: "CYMI Brasil",
         location: "Sete Lagoas, Minas Gerais · Presencial",
         bullets: [
@@ -45,7 +59,7 @@ Costumo dizer que o que ainda não sei, me esforço ao máximo para aprender o m
         ],
       },
       {
-        date: "mar 2024 - abr 2025",
+        date: "fev 2024 - fev 2025",
         title: "Assistente Técnico de Qualidade",
         company: "CYMI Brasil",
         location: "Sacramento, Minas Gerais · Híbrido",
@@ -57,7 +71,7 @@ Costumo dizer que o que ainda não sei, me esforço ao máximo para aprender o m
         ],
       },
       {
-        date: "abr 2023 - mar 2024",
+        date: "abr 2023 - dez 2023",
         title: "Auxiliar Técnico de Qualidade",
         company: "CYMI Brasil",
         location: "Santo Antônio da Patrulha, RS · Presencial",
@@ -189,8 +203,22 @@ I usually say that what I don’t know yet, I make my best effort to learn as qu
     experienceTitle: 'Professional <strong>Experience</strong>',
     experiences: [
       {
-        date: "Apr 2025 - Present",
-        title: "Technical Analyst",
+        date: "Aug 2026 - Present",
+        title: "Planning Technical Analyst · Process Automation",
+        company: "Elecnor",
+        location: "Barra, Bahia · On-site",
+        bullets: [
+          "Development of an internal RAG-based tool (E-CIP) for quick lookup of technical cost codes (CIP) with natural-language answers, speeding up the team's access to technical cost information.",
+          "Creation of a web panel (Painel RMO) for real-time reservation of labor requisition numbers, replacing the printed-sheet control and synchronizing reservations across the whole team.",
+          "Automation of planning routines and data processing with AI support, reducing manual work and execution time.",
+          "Integration and consolidation of data between internal systems (SISAP, SISGAO) and spreadsheets, ensuring standardization and traceability of information.",
+          "Cost data modeling for physical-financial analysis, detecting deviations between planned and actual figures.",
+          "Automation of recurring technical reports and analytical dashboards, reducing manual effort and standardizing the output.",
+        ],
+      },
+      {
+        date: "Feb 2025 - Dec 2025",
+        title: "Engineering Technical Analyst · Process Automation",
         company: "CYMI Brazil",
         location: "Sete Lagoas, Minas Gerais · On-site",
         bullets: [
@@ -201,7 +229,7 @@ I usually say that what I don’t know yet, I make my best effort to learn as qu
         ],
       },
       {
-        date: "Mar 2024 - Apr 2025",
+        date: "Feb 2024 - Feb 2025",
         title: "Quality Technical Assistant",
         company: "CYMI Brazil",
         location: "Sacramento, Minas Gerais · Hybrid",
@@ -213,7 +241,7 @@ I usually say that what I don’t know yet, I make my best effort to learn as qu
         ],
       },
       {
-        date: "Apr 2023 - Mar 2024",
+        date: "Apr 2023 - Dec 2023",
         title: "Quality Technical Auxiliary",
         company: "CYMI Brazil",
         location: "Santo Antônio da Patrulha, RS · On-site",
@@ -347,8 +375,22 @@ J’ai l’habitude de dire que ce que je ne sais pas encore, je fais de mon mie
     experienceTitle: 'Expérience <strong>Professionnelle</strong>',
     experiences: [
       {
-        date: "avr. 2025 - aujourd’hui",
-        title: "Analyste Technique",
+        date: "août 2026 - aujourd’hui",
+        title: "Analyste Technique de Planification · Automatisation des Processus",
+        company: "Elecnor",
+        location: "Barra, Bahia · Présentiel",
+        bullets: [
+          "Développement d’un outil interne basé sur le RAG (E-CIP) pour la consultation rapide de codes techniques de coût (CIP) avec réponse en langage naturel, accélérant l’accès de l’équipe à l’information technique de coût.",
+          "Création d’un panneau web (Painel RMO) pour la réservation en temps réel des numéros de réquisition de main-d’œuvre, remplaçant le contrôle sur feuille imprimée et synchronisant les réservations dans toute l’équipe.",
+          "Automatisation des routines de planification et du traitement des données avec l’appui de l’IA, réduisant le travail manuel et le temps d’exécution.",
+          "Intégration et consolidation des données entre systèmes internes (SISAP, SISGAO) et feuilles de calcul, garantissant la standardisation et la traçabilité des informations.",
+          "Modélisation des données de coût pour l’analyse physico-financière, avec détection des écarts entre prévu et réalisé.",
+          "Automatisation de la génération de rapports techniques et de tableaux de bord analytiques récurrents, réduisant l’effort manuel et standardisant le résultat.",
+        ],
+      },
+      {
+        date: "févr. 2025 - déc. 2025",
+        title: "Analyste Technique d’Ingénierie · Automatisation des Processus",
         company: "CYMI Brésil",
         location: "Sete Lagoas, Minas Gerais · Présentiel",
         bullets: [
@@ -359,7 +401,7 @@ J’ai l’habitude de dire que ce que je ne sais pas encore, je fais de mon mie
         ],
       },
       {
-        date: "mars 2024 - avr. 2025",
+        date: "févr. 2024 - févr. 2025",
         title: "Assistant Technique Qualité",
         company: "CYMI Brésil",
         location: "Sacramento, Minas Gerais · Hybride",
@@ -371,7 +413,7 @@ J’ai l’habitude de dire que ce que je ne sais pas encore, je fais de mon mie
         ],
       },
       {
-        date: "avr. 2023 - mars 2024",
+        date: "avr. 2023 - déc. 2023",
         title: "Auxiliaire Technique Qualité",
         company: "CYMI Brésil",
         location: "Santo Antônio da Patrulha, RS · Présentiel",
@@ -499,8 +541,22 @@ Suelo decir que lo que aún no sé, me esfuerzo al máximo para aprenderlo lo m�
     experienceTitle: 'Experiencia <strong>Profesional</strong>',
     experiences: [
       {
-        date: "abr. 2025 - actualidad",
-        title: "Analista Técnico",
+        date: "ago. 2026 - actualidad",
+        title: "Analista Técnico de Planificación · Automatización de Procesos",
+        company: "Elecnor",
+        location: "Barra, Bahia · Presencial",
+        bullets: [
+          "Desarrollo de una herramienta interna basada en RAG (E-CIP) para la consulta rápida de códigos técnicos de costo (CIP) con respuesta en lenguaje natural, agilizando el acceso del equipo a la información técnica de costo.",
+          "Creación de un panel web (Painel RMO) para la reserva en tiempo real de números de requisición de mano de obra, sustituyendo el control en hoja impresa y sincronizando las reservas en todo el equipo.",
+          "Automatización de rutinas de planificación y tratamiento de datos con apoyo de IA, reduciendo el trabajo manual y el tiempo de ejecución.",
+          "Integración y consolidación de datos entre sistemas internos (SISAP, SISGAO) y hojas de cálculo, garantizando la estandarización y trazabilidad de la información.",
+          "Modelado de datos de costo para análisis físico-financiero, con detección de desvíos entre lo previsto y lo realizado.",
+          "Automatización de la generación de informes técnicos y dashboards analíticos recurrentes, reduciendo el esfuerzo manual y estandarizando el output.",
+        ],
+      },
+      {
+        date: "feb. 2025 - dic. 2025",
+        title: "Analista Técnico de Ingeniería · Automatización de Procesos",
         company: "CYMI Brasil",
         location: "Sete Lagoas, Minas Gerais · Presencial",
         bullets: [
@@ -511,7 +567,7 @@ Suelo decir que lo que aún no sé, me esfuerzo al máximo para aprenderlo lo m�
         ],
       },
       {
-        date: "mar. 2024 - abr. 2025",
+        date: "feb. 2024 - feb. 2025",
         title: "Asistente Técnico de Calidad",
         company: "CYMI Brasil",
         location: "Sacramento, Minas Gerais · Híbrido",
@@ -523,7 +579,7 @@ Suelo decir que lo que aún no sé, me esfuerzo al máximo para aprenderlo lo m�
         ],
       },
       {
-        date: "abr. 2023 - mar. 2024",
+        date: "abr. 2023 - dic. 2023",
         title: "Auxiliar Técnico de Calidad",
         company: "CYMI Brasil",
         location: "Santo Antônio da Patrulha, RS · Presencial",
@@ -620,10 +676,10 @@ Proyecto interactivo inspirado en la serie Friends.
 };
 
 const cvLinks = {
-  pt: "https://drive.google.com/uc?export=download&id=16nexuhG6HBn7XGsdwgUjCv70PcwPYgE8",
-  en: "https://drive.google.com/uc?export=download&id=161Fw5jZp5sTATWdRJbs5c0DP924QeuyN",
-  fr: "https://drive.google.com/uc?export=download&id=161Fw5jZp5sTATWdRJbs5c0DP924QeuyN",
-  es: "https://drive.google.com/uc?export=download&id=161Fw5jZp5sTATWdRJbs5c0DP924QeuyN"
+  pt: "https://drive.google.com/uc?export=download&id=1AVxG6XOAW5ilzIrSZ5wd_Rijadhays7_",
+  en: "https://drive.google.com/uc?export=download&id=1LkJBr6xNLGsRbnAW-gzjHSsEMnvL0GMz",
+  fr: "https://drive.google.com/uc?export=download&id=1LkJBr6xNLGsRbnAW-gzjHSsEMnvL0GMz",
+  es: "https://drive.google.com/uc?export=download&id=1LkJBr6xNLGsRbnAW-gzjHSsEMnvL0GMz"
 };
 
 // Helpers (pra não quebrar se algum elemento não existir)
